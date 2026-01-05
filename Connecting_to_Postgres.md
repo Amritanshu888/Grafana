@@ -1,0 +1,7 @@
+## We will be creating Postgres SQL in our AWS
+- In AWS search for "Relational Database Services" that is RDS lick on it , there u will be able to see already created db_instances(when u click on db_instance), in order to create databases click on db_instances -> Then click on "Create DataBase".
+- There u can probably select PostgresSQL, then automatically engine version will get selected, once the engine version gets selected u can probably go and select next options like : In Templates select : Free Tier, in Availability and durability select -> Multi-AZ DB Cluster(This will be already selected), in credential settings under credential management select : Self Managed, then there u have : Master Username and Master Password that u have to select, enter postgres in both of the fields or anything of ur choice. Then save it there
+- In setting u will also have the option for public access: Set it to yes or no(or anything of ur choice) -> Mark "Yes" as u are running it for ur local machine. Then at the last just scroll dowm and click on "Create Database".
+- It will take some amount of time to get created.
+- Once ur database is created u will be able to see it in ur db_instances, there u click on database-1 , here after ur database is created ur main info that u require is ur : Endpoint and Port URL , once u click on ur created database in db-instances u will get it under Connectivity & Security Section
+- Copy ur endpoint address from there and paste it in host (Done in app.ipynb)
